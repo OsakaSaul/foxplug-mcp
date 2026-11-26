@@ -1,5 +1,7 @@
 # FoxPlug MCP server
 
+[![FoxPlug MCP connector](https://glama.ai/mcp/connectors/io.github.OsakaSaul/foxplug/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.OsakaSaul/foxplug)
+
 FoxPlug turns what you ship into launch posts, a walkthrough of your own screens and a changelog. Everything is a draft until you approve it. Nothing posts by itself.
 
 This MCP server is hosted. There is nothing to install.
