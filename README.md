@@ -35,3 +35,7 @@ This MCP server is hosted. There is nothing to install.
 ## Privacy Policy
 
 Data handling is described at https://foxplug.com/legal/privacy.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
