@@ -10,7 +10,7 @@ This MCP server is hosted. There is nothing to install.
 
 - Endpoint: https://foxplug.com/mcp (Streamable HTTP)
 - Auth: header `Authorization: Bearer fpk_YOUR_AGENT_KEY`
-- Get a key: open https://foxplug.com/app/ , Settings, Your code, Read straight from the AI tool you code in, Make an agent key. It is shown once.
+- Get a key: open https://foxplug.com/app/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp , Settings, Your code, Read straight from the AI tool you code in, Make an agent key. It is shown once.
 - Registry name: `io.github.OsakaSaul/foxplug` (Official MCP Registry)
 - Tools (11): record_work, log_update, get_brief, list_drafts, simulate_buyers, set_plan, check_drift, get_plan_status, what_nobody_knows, recall, supersede_fact. Capture is free; nothing posts.
 
@@ -29,13 +29,13 @@ This MCP server is hosted. There is nothing to install.
 
 ## Links
 
-- Home https://foxplug.com
-- Privacy https://foxplug.com/legal/privacy , terms https://foxplug.com/legal/terms , trust https://foxplug.com/trust/ , support https://foxplug.com/support.html
+- Home https://foxplug.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp
+- Privacy https://foxplug.com/legal/privacy?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp , terms https://foxplug.com/legal/terms?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp , trust https://foxplug.com/trust/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp , support https://foxplug.com/support.html?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp
 
 ## Privacy Policy
 
-Data handling is described at https://foxplug.com/legal/privacy.
+Data handling is described at https://foxplug.com/legal/privacy?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp.
 
 ---
 
-Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp), [GetFoxChat](https://getfoxchat.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp) and [MentionFox](https://mentionfox.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-mcp). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
